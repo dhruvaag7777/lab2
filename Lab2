@@ -1,0 +1,70 @@
+git --version
+git config --global user.name "chinpatel17" 
+git config --global user.email "patel007ab17@gmail.com"
+git config --list
+mkdir lab1
+cd lab1
+git init
+ls -a
+touch index.txt
+git status
+echo "good morning">index.txt
+cat index.txt
+git add index.txt
+git add .
+git commit -m "initial commit"
+git log(create repo)
+git remote add origin " git url"
+git branch -M master
+git push -u origin master 
+vi index.txt(i-edit-esc-:-wq-enter)
+cat index.txt
+git add index.txt
+git add .
+git commit -m "changes made"
+git log 
+git push -u origin master 
+git clone "url"
+
+
+mkdir git-demo-merge
+cd git-demo-merge
+git init
+echo "version1">file.txt
+git add .
+git commit -m "initial commit"
+git checkout -b feature
+echo "feature version">file1.txt
+git add .
+git commit -m "changed in feature"
+git checkout master
+echo "main version">file1.txt
+git add .
+git commit -m "change in main"
+git merge feature 
+cat file1.txt
+echo "allow main and feature branch">file1.txt
+git add .
+git commit -m "resolved merge conflict"
+git log
+----------------------
+ git --version
+git config --global user.name "chinpatel17"
+git config --global user.email "patel007ab17@gmail.com"
+git --list
+mkdir demolab
+cd demolab
+git clone https://github.com/deepaknl11/hi.txt
+cd abcd
+nano project.txt
+git add .
+git commit -m "initial commit"
+git branch
+git push -u origin main
+git branch branch-a
+git checkout branch-a
+nano pro.txt
+git add .
+git commit -m "updated branch"
+git log
+git push origin branch-a
